@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pink: #F8C8DC;
+  --lavender: #E6E6FA;
+  --accent: #D8BFD8;
+  --text-primary: #1F1F1F;
+  --text-secondary: #6B7280;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text-primary);
+  background: #ffffff;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #d88ea4 0%, #a788a7 50%, #9fa0cf 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-hero-gradient {
+    background: linear-gradient(135deg, #fff 0%, #fef0f6 30%, #f0ecff 70%, #fff 100%);
+  }
+
+  .glass {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(248, 200, 220, 0.3);
+  }
+
+  .card-shadow {
+    box-shadow: 0 4px 24px rgba(216, 191, 216, 0.18), 0 1.5px 6px rgba(248, 200, 220, 0.12);
+  }
+
+  .card-shadow-hover {
+    box-shadow: 0 12px 40px rgba(216, 191, 216, 0.35), 0 4px 16px rgba(248, 200, 220, 0.25);
+  }
+
+  .pink-glow {
+    box-shadow: 0 0 20px rgba(248, 200, 220, 0.6), 0 0 40px rgba(216, 191, 216, 0.3);
+  }
+
+  .section-padding {
+    padding: 5rem 1.5rem;
+  }
+
+  .blob {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fef0f6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #F8C8DC, #D8BFD8);
+  border-radius: 10px;
+}
+
+/* Selection */
+::selection {
+  background: #F8C8DC;
+  color: #1F1F1F;
+}
