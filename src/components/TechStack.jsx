@@ -60,7 +60,7 @@ function TechPill({ tech, index, inView }) {
         boxShadow: `0 8px 24px ${style.border}, 0 2px 8px rgba(216,191,216,0.3)`,
       }}
       whileTap={{ scale: 0.96 }}
-      className="inline-flex items-center gap-4 px-8 py-4 rounded-full cursor-default select-none"
+      className="inline-flex items-center gap-1.5 px-3 py-1.5 md:gap-4 md:px-8 md:py-4 rounded-full cursor-default select-none"
       style={{
         background: style.bg,
         border: `1.5px solid ${style.border}`,
@@ -71,13 +71,13 @@ function TechPill({ tech, index, inView }) {
       <motion.span
         animate={{ rotate: [0, 6, -6, 0] }}
         transition={{ duration: 4 + (index % 5) * 0.7, repeat: Infinity, ease: 'easeInOut', delay: index * 0.12 }}
-        className="text-3xl leading-none"
+        className="text-base md:text-3xl leading-none"
         style={{ filter: 'drop-shadow(0 1px 2px rgba(0,0,0,0.08))' }}
       >
         {tech.icon}
       </motion.span>
       <span
-        className="text-lg font-body font-semibold whitespace-nowrap"
+        className="text-[10px] md:text-lg font-body font-semibold whitespace-nowrap"
         style={{ color: style.text }}
       >
         {tech.name}
@@ -168,7 +168,7 @@ export default function TechStack() {
         </motion.div>
 
         {/* ── Pills grid (flex wrap, centered) ──────────────────────────── */}
-        <div ref={ref} className="flex flex-wrap justify-center gap-6 mt-8">
+        <div ref={ref} className="flex flex-wrap justify-center gap-2 md:gap-6 mt-8">
           <AnimatePresence mode="popLayout">
             {filtered.map((tech, i) => (
               <TechPill key={tech.name} tech={tech} index={i} inView={inView} />
