@@ -263,7 +263,7 @@ export default function Hero({ heroAnchorRef }) {
                 View Projects ✦
               </motion.a>
               <motion.a
-                href="/resume.pdf"
+                href="/daakshi.pdf"
                 download
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.97 }}
